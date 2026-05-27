@@ -1,0 +1,44 @@
+.component{
+  display: flex;
+  flex-direction: row;
+  background-color: aliceblue;
+  width: 600px;
+  height: 70px;
+  margin: 10px;
+  border-radius: 15px;
+  align-items: center;
+  justify-content: space-around;
+}
+.imageHolder{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.imageHolder img{
+  width: 100px;
+  height: 100px;
+  padding: 20px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+.rangeBar{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.button{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:50%;
+    background-color:#f3c6d3;
+    color:black;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
